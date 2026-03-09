@@ -65,9 +65,4 @@ https://www.notion.so/Hi-I-m-Dhwani-Parekh-24f5419a509480e4a7fbefa0b4110ddd
 https://www.linkedin.com/in/dhwani-parekh/
 https://medium.com/@info.learnleadgrow
 
----
-
-## 📈 GitHub Stats
-
-![stats](https://github-readme-stats.vercel.app/api?username=yourusername)
 
