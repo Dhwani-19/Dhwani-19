@@ -45,7 +45,7 @@ Automated PR review system using LLMs.
 Tech:
 Python • GitHub API • Agents
 
-🔗 Repo: In progress
+🔗 Repo: https://github.com/Dhwani-19/ai-pr-analyser
 
 ---
 
